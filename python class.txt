@@ -1,0 +1,114 @@
+for oops first letter should be capital of each word for classes first check what you need 
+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     openai key
+
+
+project additions
+ML based skin disease detection (dermoscopic remove)
+Skin diseases which
+designing(important)
+hardware
+data set from where
+
+
+
+
+
+
+🔁 Pre-trained Models (Local in Colab)
+✅ 1. Bark (by Suno)
+Text-to-speech with emotional tone
+
+Can mimic speaker style with voice prompts
+
+✅ Works in Colab (with effort)
+
+🔺 Limited control over voice conversion of existing audio
+
+✅ 2. Tortoise TTS
+High-quality cloning with text prompts + voice samples
+
+Requires GPU, runs in Colab (slow but works)
+
+Input: Reference voice + text
+
+Output: Cloned voice speaking the text
+
+✅ 3. Coqui TTS
+Many models for multilingual TTS & cloning
+
+More flexible than Bark, faster than Tortoise
+
+🌐 Web APIs (Simple + Powerful)
+✅ 4. Resemble.ai API
+Upload a voice sample
+
+Generate audio from text in cloned voice
+
+Easy to use with REST API (free trial available)
+
+✅ 5. PlayHT API
+Create voice avatars from samples
+
+Text-to-speech with cloned voice
+
+Very high quality, fas
+
+C:\Users\PMYLS>venvs\mynew\scripts\activate
+
+
+
+annotator_env
+C:\Users\PMYLS> annotator_env\Scripts\activate
+cd "C:\Users\PMYLS\OneDrive\Desktop\python devcastle\.idea\usman streamlit calculator\projects"
+streamlit run GUI.py
+
+
+
+C:\Users\PMYLS>python -m venv annotator_env
+
+C:\Users\PMYLS>annotator_env\Scripts\activate  # Windows
+
+(annotator_env) C:\Users\PMYLS>pip install streamlit==1.21.0 streamlit-drawable-canvas==0.9.0
+Collecting streamlit==1.21.0
+  Using cached streamlit-1.21.0-py2.py3-none-any.whl.metadata (7.3 kB)
+Collecting streamlit-drawable-canvas==0.9.0
+  Downloading streamlit_drawable_canvas-0.9.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting altair<5,>=3.2.0 (from streamlit==1.21.0)
+  Using cached altair-4.2.2-py3-none-any.whl.metadata (13 kB)
+Collecting blinker>=1.0.0 (from streamlit==1.21.0)
+  Using cached blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting cachetools>=4.0 (from streamlit==1.21.0)
+  Using cached cachetools-5.5.2-py3-none-any.whl.metadata (5.4 kB)
+Collecting click>=7.0 (from streamlit==1.21.0)
+  Using cached click-8.1.8-py3-none-any.whl.metadata (2.3 kB)
+Collecting importlib-metadata>=1.4 (from streamlit==1.21.0)
+  Using cached importlib_metadata-8.7.0-py3-none-any.whl.metadata (4.8 kB)
+Collecting numpy (from streamlit==1.21.0)
+  Using cached numpy-2.2.5-cp312-cp312-win_amd64.whl.metadata (60 kB)
+Collecting packaging>=14.1 (from streamlit==1.21.0)
+  Using cached packaging-25.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting pandas<2,>=0.25 (from streamlit==1.21.0)
+  Downloading pandas-1.5.3.tar.gz (5.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.2/5.2 MB 21.4 kB/s eta 0:00:00
+  Installing build dependencies ... /
+
+
+
+
+
+
+Voice conversion mean cloning k ak voice k lahaaz sa agli update
+voice sampling text to speech
+video faces recognition face replace etc 
+
+
+
+
+
+Add auto LED timeout
+
+🟢 Add dose reminder popup
+
+🟢 Add red blinking LED for low quantity
+
+🟢 Refactor Dose tab for cleaner UI
